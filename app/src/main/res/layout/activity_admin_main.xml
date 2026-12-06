@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#f7ede8"
+    android:orientation="vertical"
+    android:padding="24dp"
+    tools:context=".ui.AdminMainActivity">
+
+    <TextView
+        android:id="@+id/tvAdminBaslik"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:padding="10dp"
+        android:text="Admin Yönetim Paneli"
+        android:textColor="#502d55"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/AdminHosgeldin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="28dp"
+        android:paddingStart="10dp"
+        android:text="Hoş geldiniz"
+
+        android:textColor="#7a5c8c"
+        android:textSize="16sp" />
+
+    <Button
+        android:id="@+id/btnUrunYonetimi"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginBottom="12dp"
+        android:backgroundTint="#502d55"
+        android:text="Ürün Yönetimi (Ekle / Düzenle / Sil)"
+        android:textColor="#f7ede8" />
+
+    <Button
+        android:id="@+id/btnSiparisTakip"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginBottom="12dp"
+        android:backgroundTint="#502d55"
+        android:text="Sipariş Takibi ve Onay"
+        android:textColor="#f7ede8" />
+
+    <Button
+        android:id="@+id/btnKullaniciYonetimi"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginBottom="12dp"
+        android:backgroundTint="#502d55"
+        android:text="Kullanıcı Yönetimi"
+        android:textColor="#f7ede8" />
+
+    <Button
+        android:id="@+id/btnAdminProfil"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginBottom="24dp"
+        android:backgroundTint="#502d55"
+        android:text="Profil Bilgilerim"
+        android:textColor="#f7ede8" />
+
+    <Button
+        android:id="@+id/btnAdminCikis"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:backgroundTint="#935073"
+        android:text="Çıkış Yap"
+        android:textColor="#f7ede8" />
+
+
+</LinearLayout>

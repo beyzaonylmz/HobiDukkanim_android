@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "164990085032",
+    "project_id": "hobidukkani",
+    "storage_bucket": "hobidukkani.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:164990085032:android:275c1962db6ce739de5f9d",
+        "android_client_info": {
+          "package_name": "com.example.hobidukkani"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDm5dXRPOlWXA87pH1qaXWx3hksA6C-rXE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

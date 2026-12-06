@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7EDE8"
+    android:padding="20dp"
+    tools:context=".ui.ProfileActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:layout_editor_absoluteX="20dp">
+        <ImageButton
+            android:id="@+id/btnGeri"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Geri Dön"
+            android:padding="12dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/geri_butonu"
+            app:tint="#502D55" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:paddingStart="10dp"
+            android:text="Profilim"
+            android:textColor="#502d73"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvRolBilgi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:background="#e5d0dc"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:text="Rol: kullanıcı"
+            android:textColor="#7A5C8E"
+            android:textSize="13sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingStart="10dp"
+            android:text="Ad Soyad"
+            android:textColor="#502d73"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etProfilAd"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="12dp"
+            android:hint="Ad Soyad"
+            android:inputType="textPersonName"
+            android:textColor="#502d73" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingStart="10dp"
+            android:text="E-posta"
+            android:textColor="#502d73"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etProfilEmail"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="16dp"
+            android:hint="E-posta"
+            android:inputType="textEmailAddress"
+            android:textColor="#502d73" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp"
+            android:paddingStart="10dp"
+            android:text="Teslimat İli / İlçesi"
+            android:textColor="#502d73"
+            android:textStyle="bold"
+            android:id="@+id/etTeslimatIlIlce"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvIl"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:background="#E5D0DC"
+                android:drawableEnd="@android:drawable/arrow_down_float"
+                android:gravity="center_vertical"
+                android:hint="İl Seçin"
+                android:paddingHorizontal="12dp"
+                android:textColor="#502D55"
+                android:textColorHint="#7A5C8E"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvIlce"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:background="#E5D0DC"
+                android:drawableEnd="@android:drawable/arrow_down_float"
+                android:gravity="center_vertical"
+                android:hint="İlçe Seçin"
+                android:paddingHorizontal="12dp"
+                android:textColor="#502D55"
+                android:textColorHint="#7A5C8E"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnBilgileriGuncelle"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="10dp"
+            android:backgroundTint="#502D55"
+            android:text="Bilgileri Güncelle"
+            android:textColor="#F7EDE8" />
+
+        <Button
+            android:id="@+id/btnSifreSifirla"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="10dp"
+            android:backgroundTint="#502D55"
+            android:text="Şifre Sıfırlama E-postası Gönder"
+            android:textColor="#F7EDE8" />
+
+        <Button
+            android:id="@+id/btnHesabiPasiflestir"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:backgroundTint="#935073"
+            android:text="Üyeliği Dondur"
+            android:textColor="#F7EDE8" />
+
+        <TextView
+            android:id="@+id/tvSiparislerBaslik"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Son Siparişlerim"
+            android:textColor="#502D55"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvSiparislerim"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#E5D0DC"
+            android:padding="12dp"
+            android:text="Henüz siparişiniz yok."
+            android:textColor="#502D55"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
